@@ -1,0 +1,10 @@
+title       = "vam"
+baseURL     = "https://vam-cli.tamnd.com/"
+description = "A command line for the Victoria and Albert Museum."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/vam-cli"
